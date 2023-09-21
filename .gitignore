@@ -1,0 +1,4 @@
+*.mp4
+*.aup3
+config.bat
+node_modules
